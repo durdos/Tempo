@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.6.0** · 2026-11-30 · la boucle sans fin, nouvelle forme et nouveau logo de Tempo : un anneau plein qui tourne sur lui-même, sur l’accueil, l’icône et la favicon
 - **5.5.2.2** · 2026-11-30 · plus d’écran noir au chargement sur ordinateur (la police ne bloque plus le premier affichage, la page s’annonce claire au navigateur) et la nouvelle version arrive tout de suite, sans vieille copie (132)
 - **5.5.2.1** · 2026-11-30 · plus d’écran noir au lancement sur iPhone : couleur de démarrage blanche, ton thème appliqué dès la première image (mis en ligne avec la 5.5.2)
 - **5.5.2** · 2026-11-30 · la numérotation passe en chiffres : refonte, nouveauté, retouche, correctif (131)
