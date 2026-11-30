@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.7.1** · 2026-11-30 · la revue complète : les puces choisies et le jour J de nouveau lisibles (blanc sur blanc), plus aucun reste d’orange, de bleu ou de violet (tuiles, légendes, barres), le bouton Mangé visible dans la carte noire, un seul point après « déc. », plus de tirets demi-cadratins, la cible des midis lisible devant les barres, des titres qui ne se coupent plus
 - **5.7.0** · 2026-11-30 · en arrivant, ta fatigue plutôt que ton sommeil (et pourquoi : grosse journée, malade, stress…), quatre notes en fin de séance (sensation, plaisir, difficulté, fatigue), et le coach de l’accueil qui les lit comme /muscle
 - **5.6.0** · 2026-11-30 · la boucle sans fin, nouvelle forme et nouveau logo de Tempo : un anneau plein qui tourne sur lui-même, sur l’accueil, l’icône et la favicon
 - **5.5.2.2** · 2026-11-30 · plus d’écran noir au chargement sur ordinateur (la police ne bloque plus le premier affichage, la page s’annonce claire au navigateur) et la nouvelle version arrive tout de suite, sans vieille copie (132)
