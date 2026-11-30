@@ -1,14 +1,16 @@
 # Tempo · notes de version
 
-La version se lit en trois chiffres : **grosse refonte** · **nouveauté pratique** · **petite retouche**.
-Exemple : passer de 5.5.1 à 5.5.2, c'est une retouche ; à 5.6.0, une nouveauté ; à 6.0.0, une refonte.
+La version se lit en quatre chiffres au plus : **grosse refonte** · **nouveauté pratique** · **petite retouche** · **correctif**.
+Exemple : de 5.5.2 à 5.5.2.1, un correctif ; à 5.5.3, une retouche ; à 5.6.0, une nouveauté ; à 6.0.0, une refonte.
 
 L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
-- **5.5.2** · 2026-11-30 · plus d’écran noir au chargement, et la numérotation passe en trois chiffres : refonte, nouveauté, retouche (131)
+- **5.5.2.2** · 2026-11-30 · plus d’écran noir au chargement sur ordinateur (la police ne bloque plus le premier affichage, la page s’annonce claire au navigateur) et la nouvelle version arrive tout de suite, sans vieille copie (132)
+- **5.5.2.1** · 2026-11-30 · plus d’écran noir au lancement sur iPhone : couleur de démarrage blanche, ton thème appliqué dès la première image (mis en ligne avec la 5.5.2)
+- **5.5.2** · 2026-11-30 · la numérotation passe en chiffres : refonte, nouveauté, retouche, correctif (131)
 - **5.5.1** · 2026-11-30 · changer de jour depuis la carte Ton midi de l'accueil (130)
 - **5.5.0** · 2026-11-30 · changer un midi de jour dans Alimentation (129)
 - **5.4.0** · 2026-11-29 · corriger ses mensurations et la durée d'une nuit à la main (128)
