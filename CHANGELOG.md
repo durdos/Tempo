@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.13.3** · 2026-12-01 · photos nettoyées : le bruit des fonds sombres retiré (c’est lui qui faisait l’effet pixélisé sur les écrans OLED), un léger renfort de netteté et une compression encore plus douce. Tempo les retélécharge une fois
 - **5.13.2** · 2026-12-01 · photos plus nettes : les 31 photos réexportées depuis les originaux, en plus grand (1536 px) et moins compressées, pour qu’il n’y ait plus de pavés dans les zones sombres. Tempo les retélécharge une fois
 - **5.13.1** · 2026-12-01 · le coach de l’accueil répartit ses conseils sur toute la hauteur de sa carte : plus de vide en bas, aligné avec la séance du jour
 - **5.13.0** · 2026-12-01 · la page Cycle refaite : départ le premier samedi de janvier (compte à rebours, dates et semaines recalés), plus de biceps dans la carte du cycle (elle garde sa photo), ton corps avec la photo de dos (et ton muscle, ton gras, ton poids), les blocs en cartes noires avec leur photo, leur grand numéro, leurs titres alignés et leurs semaines. Sur l’accueil, la balance se remplit (la courbe de ton poids, ton muscle, ton gras, tes pesées) et le coach prend un grand nœud chromé, discret, en fond. Règle gardée partout : jamais une photo et un objet chromé dans la même carte
