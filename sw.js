@@ -1,8 +1,11 @@
 /* Tempo : garde l'app en mémoire pour qu'elle s'ouvre vite, même sans réseau */
-const V='tempo-5.7.1';
+const V='tempo-5.8.0';
+/* 5.8 : les photos ont leur propre copie, gardée d'une version à l'autre, et rangée dès l'installation : elles sont là même sans réseau à la salle */
+const PH='tempo-photos-1',PHOTOS=["./p/acc1.webp", "./p/acc2.webp", "./p/calme.webp", "./p/cyB.webp", "./p/cyD.webp", "./p/cyF.webp", "./p/dc.webp", "./p/deload.webp", "./p/end.webp", "./p/fente.webp", "./p/fin1.webp", "./p/fin2.webp", "./p/fin3.webp", "./p/force1.webp", "./p/force2.webp", "./p/gain.webp", "./p/mil1.webp", "./p/mil2.webp", "./p/pr.webp", "./p/row.webp", "./p/sdt.webp", "./p/squat.webp", "./p/trac.webp", "./p/w1.webp", "./p/w2.webp", "./p/w3.webp"];
 const SHELL=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
-self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
+self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==V&&k!==PH).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));
+  caches.open(PH).then(c=>Promise.all(PHOTOS.map(u=>c.match(u).then(h=>h||c.add(u).catch(()=>{}))))).catch(()=>{})});
 self.addEventListener('fetch',e=>{
   const r=e.request;if(r.method!=='GET')return;
   const u=new URL(r.url);
@@ -16,6 +19,10 @@ self.addEventListener('fetch',e=>{
       const slow=new Promise(ok=>setTimeout(ok,2500)).then(()=>c.match('./index.html'));
       try{return await Promise.race([net,slow.then(x=>x||net)])}catch(err){return (await c.match('./index.html'))||Response.error()}
     })());
+    return;
+  }
+  if(u.origin===location.origin&&/\/p\/[\w-]+\.webp$/.test(u.pathname)){
+    e.respondWith(caches.open(PH).then(async c=>{const hit=await c.match(r);if(hit)return hit;const res=await fetch(r);if(res.ok)c.put(r,res.clone());return res}));
     return;
   }
   /* icônes, manifeste, polices : la copie d'abord */
