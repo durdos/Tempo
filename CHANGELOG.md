@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.11.0** · 2026-12-01 · ton année et ton corps sur l’accueil, sur une ligne avant ta progression : l’année avec son tableau mois par mois (la page Ton année disparaît, son adresse mène à l’accueil), ton corps avec la courbe de ton V. Le pied de page sur toutes les pages
 - **5.10.0** · 2026-12-01 · une photo sur l’accueil : la carte à côté de ta séance du jour s’ouvre sur la photo de son mouvement principal, ou de son sport (anneaux pour le CrossFit et l’Hyrox, montagne pour la marche, rue de nuit pour le run, ballon pour le foot)
 - **5.9.0** · 2026-12-01 · ton corps sur une photo : la carte des mensurations passe en noir, la silhouette devient une photo de dos, tes cinq mesures autour avec leur point
 - **5.8.0** · 2026-12-01 · les photos : le bloc en cours du mode séance prend la photo de son mouvement ou de son type de bloc, la fin de séance a la sienne (et celle du record quand tu en bats un), et le cycle montre la photo de son bloc ou de la semaine allégée. 26 photos étalonnées pareil, gardées hors connexion
