@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.14.0** · 2026-12-01 · la récompense de fin de séance : dès qu’une séance faite est enregistrée (mode séance, Valider, /sport ou à la main), un récap animé en trois écrans. Tes photos qui tombent en pile avec le check vert, le titre en chrome vert et « Yes. » ; tes chiffres qui montent (durée, tonnage ou charge, calories, sensation) comparés à la dernière du même genre ; ta semaine en billes, l’objectif et tes records. Passer pour fermer, le simulateur la montre aussi
 - **5.13.3** · 2026-12-01 · photos nettoyées : le bruit des fonds sombres retiré (c’est lui qui faisait l’effet pixélisé sur les écrans OLED), un léger renfort de netteté et une compression encore plus douce. Tempo les retélécharge une fois
 - **5.13.2** · 2026-12-01 · photos plus nettes : les 31 photos réexportées depuis les originaux, en plus grand (1536 px) et moins compressées, pour qu’il n’y ait plus de pavés dans les zones sombres. Tempo les retélécharge une fois
 - **5.13.1** · 2026-12-01 · le coach de l’accueil répartit ses conseils sur toute la hauteur de sa carte : plus de vide en bas, aligné avec la séance du jour
