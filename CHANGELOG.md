@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.13.1** · 2026-12-01 · le coach de l’accueil répartit ses conseils sur toute la hauteur de sa carte : plus de vide en bas, aligné avec la séance du jour
 - **5.13.0** · 2026-12-01 · la page Cycle refaite : départ le premier samedi de janvier (compte à rebours, dates et semaines recalés), plus de biceps dans la carte du cycle (elle garde sa photo), ton corps avec la photo de dos (et ton muscle, ton gras, ton poids), les blocs en cartes noires avec leur photo, leur grand numéro, leurs titres alignés et leurs semaines. Sur l’accueil, la balance se remplit (la courbe de ton poids, ton muscle, ton gras, tes pesées) et le coach prend un grand nœud chromé, discret, en fond. Règle gardée partout : jamais une photo et un objet chromé dans la même carte
 - **5.12.0** · 2026-12-01 · ton année refaite : sur fond noir, douze petits calendriers de points (vert mieux, gris plus légère, rouge moins bien, blanc record), quatre grands chiffres, l’année au choix et le détail du mois touché. La dernière séance sur fond noir avec la photo de son mouvement ou de son sport, et le coach qui remplit sa place libre avec les galets chromés au lieu de la laisser vide
 - **5.11.0** · 2026-12-01 · ton année et ton corps sur l’accueil, sur une ligne avant ta progression : l’année avec son tableau mois par mois (la page Ton année disparaît, son adresse mène à l’accueil), ton corps avec la courbe de ton V. Le pied de page sur toutes les pages
