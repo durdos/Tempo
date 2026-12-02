@@ -1,5 +1,5 @@
 /* Tempo : garde l'app en mémoire pour qu'elle s'ouvre vite, même sans réseau */
-const V='tempo-5.16.0';
+const V='tempo-5.16.1';
 /* 5.8 : les photos ont leur propre copie, gardée d'une version à l'autre, et rangée dès l'installation : elles sont là même sans réseau à la salle */
 const PH='tempo-photos-3',PHOTOS=["./p/acc1.webp", "./p/acc2.webp", "./p/calme.webp", "./p/cf.webp", "./p/corps.webp", "./p/cyB.webp", "./p/cyD.webp", "./p/cyF.webp", "./p/dc.webp", "./p/deload.webp", "./p/end.webp", "./p/fente.webp", "./p/fin1.webp", "./p/fin2.webp", "./p/fin3.webp", "./p/foot.webp", "./p/force1.webp", "./p/force2.webp", "./p/gain.webp", "./p/marche.webp", "./p/mil1.webp", "./p/mil2.webp", "./p/pr.webp", "./p/row.webp", "./p/run.webp", "./p/sdt.webp", "./p/squat.webp", "./p/trac.webp", "./p/w1.webp", "./p/w2.webp", "./p/w3.webp"];
 const SHELL=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./apple-touch-icon.png'];
