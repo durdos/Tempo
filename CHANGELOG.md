@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.16.2.2** · 2026-12-02 · séance : toucher une bille (1, 2, 3, 4) change de série sur place, sans le fondu qui donnait l’impression de recharger la page
 - **5.16.2.1** · 2026-12-02 · séance : la barre du haut (réduire, Exos, chrono, Terminer) descend un peu et ne colle plus à l’heure et à l’encoche de l’iPhone
 - **5.16.2** · 2026-12-02 · séance : un « − » à côté du « + » retire la dernière série pas encore faite (et si tout le reste est fait, le bloc suivant arrive) ; le bouton « Exos » en haut montre tous les exercices de la séance pour passer à un autre bloc quand une machine est prise, tu reviens au premier ensuite ; un appui long ne sélectionne plus les chiffres
 - **5.16.1** · 2026-12-02 · séance : ta forme du jour se valide toute seule quand tout est rempli, même fatigué avec une raison (plus besoin de « C’est noté ») ; à l’échauffement, toucher un exercice le coche, et le i à droite ouvre la fiche, maintenant avec ses photos en couleur ; fin de séance : les chiffres des notes passent en gras, comme la charge pendant la séance
