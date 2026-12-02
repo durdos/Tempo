@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.15.2** · 2026-12-02 · fin de séance : la photo descend sous la barre du haut et se voit presque en entier, sans zoom ; la barre du haut (retour, séance test, durée) descend un peu et devient nette, sans effet flou derrière
 - **5.15.1** · 2026-12-02 · fin de séance, le haut retravaillé : la photo moins zoomée, un voile plus franc derrière la barre du haut pour bien lire tes notes, des boutons plus discrets, et la zone de l’heure de l’iPhone passe en noir au lieu d’une bande grise, aussi pendant la récompense
 - **5.15.0** · 2026-12-02 · la fin de séance refaite : en plein écran sur la photo de ta séance. Une note à la fois, au pouce : les chiffres défilent comme une molette, celui du milieu grandit en chromé et devient ta note, la photo s’éclaire de 1 à 10 en suivant ton pouce, et la note suivante arrive toute seule. Tes quatre notes s’alignent, tu touches celle à changer, tu ajoutes une remarque si tu veux, puis tu glisses jusqu’au bout pour enregistrer : la barre passe au vert chromé de Tempo et la récompense prend le relais. La durée se corrige en haut à droite
 - **5.14.1.1** · 2026-12-02 · fin de séance : toucher une des quatre notes ne fait plus remonter la fenêtre en haut ni clignoter le fond. La note s’allume sur place et tu enchaînes les suivantes sans rien chercher
