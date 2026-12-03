@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.17.0** · 2026-12-03 · 45 nouvelles photos, étalonnées comme les 31 d’avant (76 en tout) : une photo par mouvement pour le hip thrust, la presse, le leg curl et le leg extension, les mollets, les dips, les pompes, le tirage vertical, les élévations latérales, l’oiseau, le face pull, l’écarté, le développé incliné et prise serrée, le curl incliné et concentré, la barre au front, le goblet squat, les fentes bulgares, les haussements ; et une 2e ou 3e photo pour le squat, le soulevé de terre, le couché, le militaire, le rowing, les tractions, les fentes, le gainage, les curls, l’échauffement, les finishers et le retour au calme, choisie selon le jour
 - **5.16.5** · 2026-12-03 · la salle commence le lundi 14 décembre : l’aperçu du cycle, le compte à rebours et les semaines se calent sur ce lundi (plus sur janvier), en attendant le premier /muscle du dimanche 13
 - **5.16.4** · 2026-12-03 · superset : toucher l’exercice qui n’est pas en cours passe dessus, sur place ; la fiche s’ouvre seulement avec le i
 - **5.16.3** · 2026-12-03 · séance : un badge « Un bras à la fois », « Une jambe à la fois » ou « En alterné » quand l’exercice le demande (lu dans le nom, la quantité ou la note du coach), « par bras » à côté des reps (en alterné : « 6 par bras » pour 12 reps), et « par haltère » sous la charge quand tu tiens deux haltères. La molette et le repos le disent aussi
