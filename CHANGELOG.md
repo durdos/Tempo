@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.16.3** · 2026-12-03 · séance : un badge « Un bras à la fois », « Une jambe à la fois » ou « En alterné » quand l’exercice le demande (lu dans le nom, la quantité ou la note du coach), « par bras » à côté des reps (en alterné : « 6 par bras » pour 12 reps), et « par haltère » sous la charge quand tu tiens deux haltères. La molette et le repos le disent aussi
 - **5.16.2.2** · 2026-12-02 · séance : toucher une bille (1, 2, 3, 4) change de série sur place, sans le fondu qui donnait l’impression de recharger la page
 - **5.16.2.1** · 2026-12-02 · séance : la barre du haut (réduire, Exos, chrono, Terminer) descend un peu et ne colle plus à l’heure et à l’encoche de l’iPhone
 - **5.16.2** · 2026-12-02 · séance : un « − » à côté du « + » retire la dernière série pas encore faite (et si tout le reste est fait, le bloc suivant arrive) ; le bouton « Exos » en haut montre tous les exercices de la séance pour passer à un autre bloc quand une machine est prise, tu reviens au premier ensuite ; un appui long ne sélectionne plus les chiffres
