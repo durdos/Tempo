@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.18.2.1** · 2026-12-04 · l’icône de l’onglet change de nom de fichier : les navigateurs qui gardaient l’ancien logo en mémoire prennent enfin le cycle
 - **5.18.2** · 2026-12-03 · le cycle en 3D (Séance du jour, pied de page) n’a plus l’air pixelisé : ses bords arrondis sont lissés et il est dessiné à la pleine finesse de l’écran
 - **5.18.1** · 2026-12-03 · Séance du jour : le cycle plus gros, qui déborde de la carte, sous le même angle que sur la planche du logo ; le pied de page prend la même scène, le cycle en gros plan à droite, avec le logo à plat en blanc, plus grand que le mot, et « Tempo » en gras comme sur la planche ; l’icône de l’onglet devient celle de l’app
 - **5.18.0** · 2026-12-03 · nouveau logo, « Le cycle » : quatre quarts d’anneau en chrome, les quatre blocs de ton cycle. Il remplace l’éclair partout (icône de l’app sur l’iPhone, onglet, barre de gauche, en-tête, pied de page). La carte « Séance du jour » reprend l’image de Tempo : le cycle en gros plan derrière, en chrome, à moitié caché par les bords, qui tourne très lentement, avec du grain. Les objets 3D des autres pages sont refaits à partir des pièces du cycle, en chrome, laque noire et céramique : les pièces posées (Ton corps), le cycle éclaté (Alimentation), le double cycle (le coach et le pied de page), le demi-cycle en croissant (Sommeil)
