@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.20.1** · 2026-12-08 · sept photos couleur, une par groupe musculaire : épaules en bleu, jambes en rouge, fessiers en or, dos en vert, pecs en violet, bras en orange, abdos en cyan. Sur une séance muscu, « Au programme » prend la photo du groupe de l’exercice principal et l’annonce sur le ciel (« Au programme, Jambes. »). Les autres sports gardent leurs photos noires
 - **5.20.0** · 2026-12-08 · première photo couleur : sur une séance Haut du cycle, la carte « Au programme » devient une photo en pleine carte, prise sous un ciel bleu qui donne toute la couleur, avec « Au programme » posé sur le ciel. Les autres séances gardent leurs photos noires
 - **5.19.6** · 2026-12-08 · l’objectif de sommeil passe à 7 h, mesurées par ta montre : elle ne compte que le temps vraiment endormi, réveils déduits, donc 7 h mesurées, c’est environ 8 h au lit. Toutes les barres, les « 7 h ou plus » et le conseil du coach suivent
 - **5.19.5** · 2026-12-07 · en séance, la consigne du coach sous chaque exercice ressort mieux (l’étincelle du coach). Tractions et dips : tu choisis Sans aide, Élastique ou Contrepoids, et au contrepoids tu renseignes le poids de l’aide. L’aide est gardée en kg négatifs (−15 kg = 15 kg d’aide), pour que moins d’aide compte comme un progrès dans tes records, et la séance suivante reprend ton aide de la dernière fois
