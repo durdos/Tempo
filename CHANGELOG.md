@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.20.2** · 2026-12-08 · trois sports de plus en couleur : CrossFit en jaune, foot en magenta, randonnée en rose (une séance de marche dont le titre parle de rando). La carte prend aussi la photo quand la séance n’a pas d’exercices détaillés, comme un match. La marche simple garde sa photo noire en attendant la sienne
 - **5.20.1** · 2026-12-08 · sept photos couleur, une par groupe musculaire : épaules en bleu, jambes en rouge, fessiers en or, dos en vert, pecs en violet, bras en orange, abdos en cyan. Sur une séance muscu, « Au programme » prend la photo du groupe de l’exercice principal et l’annonce sur le ciel (« Au programme, Jambes. »). Les autres sports gardent leurs photos noires
 - **5.20.0** · 2026-12-08 · première photo couleur : sur une séance Haut du cycle, la carte « Au programme » devient une photo en pleine carte, prise sous un ciel bleu qui donne toute la couleur, avec « Au programme » posé sur le ciel. Les autres séances gardent leurs photos noires
 - **5.19.6** · 2026-12-08 · l’objectif de sommeil passe à 7 h, mesurées par ta montre : elle ne compte que le temps vraiment endormi, réveils déduits, donc 7 h mesurées, c’est environ 8 h au lit. Toutes les barres, les « 7 h ou plus » et le conseil du coach suivent
