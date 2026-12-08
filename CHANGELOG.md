@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.19.6** · 2026-12-08 · l’objectif de sommeil passe à 7 h, mesurées par ta montre : elle ne compte que le temps vraiment endormi, réveils déduits, donc 7 h mesurées, c’est environ 8 h au lit. Toutes les barres, les « 7 h ou plus » et le conseil du coach suivent
 - **5.19.5** · 2026-12-07 · en séance, la consigne du coach sous chaque exercice ressort mieux (l’étincelle du coach). Tractions et dips : tu choisis Sans aide, Élastique ou Contrepoids, et au contrepoids tu renseignes le poids de l’aide. L’aide est gardée en kg négatifs (−15 kg = 15 kg d’aide), pour que moins d’aide compte comme un progrès dans tes records, et la séance suivante reprend ton aide de la dernière fois
 - **5.19.4** · 2026-12-07 · tes séances arrivent en violet dans Google Agenda, plus en rouge. Celles déjà prévues repassent en violet toutes seules, à la prochaine ouverture de Tempo
 - **5.19.3** · 2026-12-07 · le cycle démarre le mercredi 9 décembre. La semaine 1 devient une semaine de démarrage (mercredi à dimanche) : le cycle 1 fait 17 semaines et finit toujours le dimanche 4 avril, bloc 1 de S1 à S7, bloc 2 de S8 à S13, bloc 3 de S14 à S17, semaines allégées S7 et S13. Ta photo 2 passe au mardi 1er juin
