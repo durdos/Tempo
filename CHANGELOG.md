@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.22.4** · 2026-12-09 · une seule police partout. Les petits libellés en police à chasse fixe (Protéines, Calories, les séries et les repos d’Au programme, les dates sous les graphiques, les chiffres du pied de page…) passent en Geist, la police de la date en haut de l’accueil. Les chiffres gardent la même largeur, pour rester alignés en colonne, et l’app ne charge plus la Geist Mono
 - **5.22.3** · 2026-12-09 · Au programme : le sportif est vraiment au milieu de la moitié gauche, sur tous les écrans d’ordinateur. Les photos élargies changent de nom, pour que l’app ne ressorte plus l’ancienne copie qu’elle gardait, et la carte ne devient jamais plus large que 1,6 fois sa hauteur, pour qu’il reste toujours assez de photo à gauche du sportif
 - **5.22.2** · 2026-12-09 · Au programme : sur ordinateur, le sportif est centré dans la moitié gauche de la carte, quelle que soit la taille de l’écran. Le foot, le CrossFit et la randonnée s’affichent aussi en « Au programme, Foot. », avec leurs conseils posés à plat sur la photo
 - **5.22.1** · 2026-12-09 · Au programme : sur ordinateur, le sportif est toujours à gauche et le texte à droite. Randonnée et Fessiers passent dans ce sens, le sportif d’Abdos se décale un peu plus à gauche
