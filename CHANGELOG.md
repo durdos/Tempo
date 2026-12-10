@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.23.0** · 2026-12-10 · Ton midi, sur l’accueil, parle comme Ta nuit et Ta balance : le plat en grand, ses protéines en pastille verte (rouge sous la cible) avec les calories, les barres des derniers midis face à ta cible (le midi du jour marqué, les prochains en pointillés), puis trois chiffres : calories, moyenne sur 4 semaines, midis mangés cette semaine. Le double anneau et les ronds de la semaine s’en vont
 - **5.22.5.1** · 2026-12-09 · la fin du bloc 4 et du graphique s’arrête au 1er juin, jour de la photo 2, et plus au dimanche 6 juin
 - **5.22.5** · 2026-12-09 · un seul cycle jusqu’à la photo 2. Le cycle muscu passe de 17 à 26 semaines, du 9 décembre au mardi 1er juin, en 4 blocs : bases et volume, force et intensité, volume et hypertrophie, définition. Semaines allégées : 7, 13 et 19, et la semaine 26 pour les tests et la photo 2. Tempo réécrit le cycle dans le Sheet à la première ouverture. La frise des semaines passe sur deux lignes, et le premier du mois s’écrit « 1er »
 - **5.22.4** · 2026-12-09 · une seule police partout. Les petits libellés en police à chasse fixe (Protéines, Calories, les séries et les repos d’Au programme, les dates sous les graphiques, les chiffres du pied de page…) passent en Geist, la police de la date en haut de l’accueil. Les chiffres gardent la même largeur, pour rester alignés en colonne, et l’app ne charge plus la Geist Mono
