@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.24.1** · 2026-12-10 · Dernière séance et Cette semaine ne font plus qu’un bloc, comme Au programme : la photo de la dernière séance couvre tout le bloc sur ordinateur, avec un voile pour lire les deux moitiés, séparées par un filet. Sur iPhone, les deux parties s’empilent dans le même bloc
 - **5.24.0** · 2026-12-10 · l’accueil parle une seule langue, celle du hero, d’Au programme, de Ton année et de Ton corps. Les en-têtes de cartes perdent leur icône carrée : un libellé gris, puis le titre. Les petites stats n’ont plus de cases grises, les pastilles n’ont plus qu’un style, les courbes de Tes chiffres sont plus légères et Force a sa ligne de base. Cette semaine passe en scène sombre à côté de Dernière séance, avec les jours en points comme Ton année (vert fait, cerclé prévu, anneau blanc aujourd’hui), et sa flèche rejoint l’en-tête
 - **5.23.0** · 2026-12-10 · Ton midi, sur l’accueil, parle comme Ta nuit et Ta balance : le plat en grand, ses protéines en pastille verte (rouge sous la cible) avec les calories, les barres des derniers midis face à ta cible (le midi du jour marqué, les prochains en pointillés), puis trois chiffres : calories, moyenne sur 4 semaines, midis mangés cette semaine. Le double anneau et les ronds de la semaine s’en vont
 - **5.22.5.1** · 2026-12-09 · la fin du bloc 4 et du graphique s’arrête au 1er juin, jour de la photo 2, et plus au dimanche 6 juin
