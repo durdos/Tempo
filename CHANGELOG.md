@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.26.0** · 2026-12-11 · la plateforme Tempo appliquée partout : la fiche séance s'ouvre sur la photo, comme Au programme, avec les chiffres fins sans cases et les listes à filets ; la fiche exercice se ferme par la croix en haut à droite, qui ramène à la séance sans faire sauter la fenêtre ; plus de vignettes d'icônes dans les en-têtes de toutes les pages ; les barres de charge en gris, la journée choisie en noir
 - **5.25.0** · 2026-12-11 · Cette semaine passe en carte claire, comme Ton midi : points verts pour les séances faites, cerclés pour les prévues, rouges pour les zappées. Dernière séance garde sa photo en sombre
 - **5.24.2** · 2026-12-11 · retour à deux blocs : Dernière séance reprend sa carte avec sa photo, Cette semaine reste à côté, en noir
 - **5.24.1** · 2026-12-10 · Dernière séance et Cette semaine ne font plus qu’un bloc, comme Au programme : la photo de la dernière séance couvre tout le bloc sur ordinateur, avec un voile pour lire les deux moitiés, séparées par un filet. Sur iPhone, les deux parties s’empilent dans le même bloc
