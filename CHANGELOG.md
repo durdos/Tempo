@@ -8,6 +8,7 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
+- **5.26.1** · 2026-12-11 · une seule grammaire pour tous les graphiques : trait noir lissé de 2 px, aire légère, un seul point sur la dernière valeur, la cible en pointillé, des valeurs rondes sur les axes, des barres grises, vertes à la cible, noire pour celle qu'on regarde ; la couleur du verdict reste dans les pastilles. Et la passe sur toutes les pages : titres fins puis gras, plus de vignettes d'icônes ni d'aplats gris, une seule pastille, les variations en pastille dans les cartes, les chiffres fins partout, les tableaux sans barre noire
 - **5.26.0** · 2026-12-11 · la plateforme Tempo appliquée partout : la fiche séance s'ouvre sur la photo, comme Au programme, avec les chiffres fins sans cases et les listes à filets ; la fiche exercice se ferme par la croix en haut à droite, qui ramène à la séance sans faire sauter la fenêtre ; plus de vignettes d'icônes dans les en-têtes de toutes les pages ; les barres de charge en gris, la journée choisie en noir
 - **5.25.0** · 2026-12-11 · Cette semaine passe en carte claire, comme Ton midi : points verts pour les séances faites, cerclés pour les prévues, rouges pour les zappées. Dernière séance garde sa photo en sombre
 - **5.24.2** · 2026-12-11 · retour à deux blocs : Dernière séance reprend sa carte avec sa photo, Cette semaine reste à côté, en noir
