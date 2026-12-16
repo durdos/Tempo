@@ -8,6 +8,12 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.12.1.1
+
+- Les tuiles du haut (Force, Volume, Calories, Muscle) et celles du cycle (Tonnage, Sensation, Records) passent au nouveau dessin et se lisent au doigt, avec leur chiffre en sable et la date de chaque point.
+- Le chiffre en sable emporte son unité (kg, %, séries…) et la carte ne bouge plus d'un pixel pendant la lecture : avant, un chiffre plus long pouvait faire passer la pastille à la ligne et décaler le graphique sous le doigt.
+- Sur les petites courbes, la date s'affiche au-dessus du point, dans la carte.
+
 ## 5.12.1
 
 - Toutes les courbes sont maintenant dessinées comme dans la maquette : trait dégradé, aire, graduations à droite, première et dernière date, point du jour qui apparaît après que la courbe s'est tracée.
