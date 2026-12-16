@@ -8,6 +8,14 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.12.1
+
+- Toutes les courbes sont maintenant dessinées comme dans la maquette : trait dégradé, aire, graduations à droite, première et dernière date, point du jour qui apparaît après que la courbe s'est tracée.
+- Elles se lisent toutes pareil : le point suit la ligne sous ton doigt, la suite s'efface, les séances apparaissent, la date s'affiche dessous. Tu lâches, tout se rembobine. Appui long puis glisse : l'écart entre deux dates.
+- Le chiffre de la carte se reforme en sable pendant que tu glisses, comme sur Volume par semaine dans la maquette (sur les courbes et sur les barres).
+- Ta nuit : de nouveau une courbe, plus grande, avec la ligne des 7 h et la lecture au doigt (les heures et les minutes changent).
+- Sur iPhone : le doigt reste sur le graphique quand tu glisses à l'horizontale, la page ne défile plus à sa place.
+
 ## 5.12
 
 - Le fil, sur les graphiques : tu poses le doigt et tu glisses, le point suit la courbe et le chiffre de la carte défile comme un compteur, avec la date sous ton doigt. Tu lâches, tout revient à aujourd'hui en repassant par chaque séance.
