@@ -8,6 +8,15 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.12
+
+- Le fil, sur les graphiques : tu poses le doigt et tu glisses, le point suit la courbe et le chiffre de la carte défile comme un compteur, avec la date sous ton doigt. Tu lâches, tout revient à aujourd'hui en repassant par chaque séance.
+- Appui long puis glisse (à la souris : clic et glisse) sur une courbe dont la carte a un chiffre : l'écart entre deux dates.
+- Sur les barres, celle sous ton doigt s'allume, ses voisines montent en vague et les autres s'effacent.
+- Partout : progression par exercice, poids et mesures du corps, mensurations, sommeil (nuits, VFC, pouls), calories, midis, volume par semaine, toi contre le plan, bilan de l'année, courbe d'un exercice et d'une mesure.
+- Ta nuit, sur l'accueil : tes 7 nuits en vraies barres, une par nuit, plus grandes et dans les couleurs de Tempo, à la place de la petite courbe.
+- La pastille, sur ordinateur : le curseur devient un point qui entoure le bouton survolé (le bouton se laisse un peu attirer), devient la barre de lecture sur une courbe et un trait dans un champ. Rien ne change sur téléphone.
+
 ## 5.11.4.1
 
 - L'effet sable marche enfin sur « Voir la séance » sur l'accueil, et sur tous les boutons qu'il avait ratés : « Ouvrir le planning », les flèches des cartes de l'accueil, la barre d'onglets et son bouton +, « Mesurer », « Ajouter », « Aujourd'hui », « Retour », les années du bilan, les objectifs de la semaine et les numéros de séance dans l'éditeur.
