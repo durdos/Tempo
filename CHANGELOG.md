@@ -8,6 +8,11 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.11.4.1
+
+- L'effet sable marche enfin sur « Voir la séance » sur l'accueil, et sur tous les boutons qu'il avait ratés : « Ouvrir le planning », les flèches des cartes de l'accueil, la barre d'onglets et son bouton +, « Mesurer », « Ajouter », « Aujourd'hui », « Retour », les années du bilan, les objectifs de la semaine et les numéros de séance dans l'éditeur.
+- Les libellés cachés de la barre d'onglets ne s'affichent plus en grains au survol.
+
 ## Tempo 5 · la DA Lignes : noir, blanc, chrome et 3D
 
 - **5.11.4** · 2026-12-16 · les boutons prennent le look de la maquette « Le sable ». Principal en noir laqué, secondaire en gris clair mat, segments et onglets avec un bloc noir pour le choix, pastilles choisies en noir, suppression en rouge doux, boutons un peu plus grands (48 px). Sur la photo de la prochaine séance et dans la barre flottante, le bouton est la pilule noire cerclée de clair. En sombre, la famille s’inverse (principal blanc, secondaire translucide)
