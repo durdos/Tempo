@@ -8,6 +8,17 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.13
+
+**Nouveauté : une vraie fiche pour chaque plat, et une pour chaque aliment.**
+
+- **Fiche plat** : touche un plat dans « Tes plats » (ou « Noter ce plat » sous ton midi). Tu le notes une fois sur trois barres : c'est bon, c'est facile à faire, tu as envie d'en remanger. Plus ton avis en quelques mots. Tu y vois aussi ses protéines et calories face à ta cible, ce qu'il y a dedans, combien de fois tu l'as mangé et ta satiété moyenne.
+- **Le remanger sans tout renoter** : « Je le mange aujourd'hui » ou « Demain » depuis la fiche, et le midi est rempli avec ce plat. S'il n'y a rien de prévu aujourd'hui, le haut de la page propose « Je mange un de mes plats » : la liste de tes plats en un tap, ou un nouveau plat (nom, protéines, calories).
+- **Fiche aliment** : dans une fiche plat, touche un ingrédient. J'adore, J'aime, Bof mais je mange, ou Jamais. Avec « Jamais », Tempo te montre tes plats qui en contiennent : tu le fais sans (le midi s'appelle alors « … (sans coriandre) »), ou tu écartes le plat. Les aliments de « Tes goûts » s'ouvrent pareil, et tu peux en ajouter un toi-même.
+- **Écarter un plat** : il sort de ta liste (filtre « Écartés » pour le retrouver ou le remettre), et /recette ne le propose plus.
+- **Tes plats** : la carte devient ta bibliothèque, triée par envie puis par date. Filtres Tous, À refaire (envie 4 ou 5), Faciles (4 ou 5), Écartés. Un plat mangé ailleurs ou chez Auchan y entre aussi, et dès que tu le notes il est rangé dans le Sheet.
+- **Tout est dans ton Sheet** : l'onglet Plats gagne sept colonnes (Bon, Facile, Envie, Statut, Sans, Mon avis, Noté le), l'onglet Aliments garde tes avis. « Préparer /recette » ajoute tes fiches à la fin du message, pour que /recette respecte tes notes, tes plats écartés et ce que tu fais sans.
+
 ## 5.12.1.1
 
 - Les tuiles du haut (Force, Volume, Calories, Muscle) et celles du cycle (Tonnage, Sensation, Records) passent au nouveau dessin et se lisent au doigt, avec leur chiffre en sable et la date de chaque point.
