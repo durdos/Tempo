@@ -8,6 +8,16 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.13.1
+
+**La fiche du plat est là où tu notes ton midi.**
+
+- Quand tu touches « Mangé » (en haut de la page ou sur un jour de « Ta semaine »), le « Tu as aimé ? » laisse la place à la fiche du plat : C'est bon, Facile à faire, Envie d'en remanger. Tu ne la remplis qu'une fois.
+- Le même plat le lendemain : rien à renoter, Tempo reprend ta fiche et ne te demande plus que ta faim après le repas (elle change d'un jour à l'autre).
+- Pour un plat Auchan ou mangé ailleurs, seulement C'est bon et Envie.
+- Ta note « C'est bon » remplit aussi l'avis du midi dans le Sheet, que /recette lit.
+- Dans « Ta semaine », le nom d'un plat ouvre sa fiche, avec sa note à côté.
+
 ## 5.13
 
 **Nouveauté : une vraie fiche pour chaque plat, et une pour chaque aliment.**
