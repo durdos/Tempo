@@ -8,6 +8,12 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.14.3
+
+- **Barre latérale à la bonne taille** : le texte était plus gros que celui des pages (15 px contre 14). Pages et listes passent à 13,5 px, les sous-titres à 11,5 px, les intitulés de section à 10,5 px, le titre du panneau à 23 px. Champ de recherche, interrupteurs, anneaux, carte et bouton noir réduits dans les mêmes proportions.
+- **Accueil** : « Aujourd'hui » ne montre plus que la séance du jour. La prochaine séance passe en tête de « À venir », avec sa date complète (« demain », « jeu. 24 », « ven. 15 janv. ») et son heure.
+- **Entraînement** : trois dernières séances au lieu de deux, maintenant que la place le permet.
+
 ## 5.14.2
 
 - **Un seul style de bouton** : tous les boutons d'action prennent le style du bouton noir de la barre (« Prochaine séance ») : noir chromé, coins de 16 px (12 px pour les petits), un reflet qui passe au survol, et l'animation en grains. Nouvelle séance, Voir la séance, Masquer l'exemple, Préparer, Coller de Claude, Synchroniser, les boutons des fiches… Les boutons qui suppriment gardent un texte rouge.
