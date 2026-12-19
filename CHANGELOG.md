@@ -8,6 +8,14 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.14.1
+
+- **Une vraie barre latérale** : collée au bord gauche, du haut en bas de l'écran, sans arrondi ni marge, avec un simple filet à droite.
+- **Le logo de Tempo** en haut à gauche du rail, à la place de la boule grise.
+- **Pictos plus petits** dans la barre (pages, sports, rail, boutons).
+- **Les boutons de la barre s'animent** comme les autres boutons de Tempo : pages, rail, « + », recherche et bouton noir.
+- **Fin du curseur maison** : la souris redevient la flèche normale. Les animations des boutons restent.
+
 ## 5.14
 
 **Nouvelle barre latérale sur ordi, une recherche partout, et des interrupteurs pour tes sports.**
