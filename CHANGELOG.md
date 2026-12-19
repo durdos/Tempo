@@ -8,6 +8,15 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.15
+
+**Chaque séance de muscu a un vrai nom.**
+
+- Plus de « Haut A », « Bas B », « Bonus » ou « OA » comme nom : une séance s'appelle comme ses deux mouvements principaux (« Tractions et rowing poitrine appuyée », « Soulevé de terre roumain et hip thrust »). L'échauffement et le cardio ne comptent pas.
+- **Pour le futur** : Tempo nomme ainsi toute séance de muscu qui arrive avec un code, d'où qu'elle vienne (/muscle, /sport, une saisie à la main).
+- **Pour le passé** : sur la page Séances, une carte montre les séances qui portent encore un code, avec leur nouveau nom, et les renomme toutes d'un tap (« Renommer »). « Plus tard » la masque jusqu'à la prochaine ouverture.
+- Le type (Haut A, Bas B, bonus) reste rangé dans l'étiquette du cycle : regroupements, filtres et suivi du cycle continuent de marcher comme avant.
+
 ## 5.14.3
 
 - **Barre latérale à la bonne taille** : le texte était plus gros que celui des pages (15 px contre 14). Pages et listes passent à 13,5 px, les sous-titres à 11,5 px, les intitulés de section à 10,5 px, le titre du panneau à 23 px. Champ de recherche, interrupteurs, anneaux, carte et bouton noir réduits dans les mêmes proportions.
