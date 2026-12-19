@@ -8,6 +8,12 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.14.2
+
+- **Un seul style de bouton** : tous les boutons d'action prennent le style du bouton noir de la barre (« Prochaine séance ») : noir chromé, coins de 16 px (12 px pour les petits), un reflet qui passe au survol, et l'animation en grains. Nouvelle séance, Voir la séance, Masquer l'exemple, Préparer, Coller de Claude, Synchroniser, les boutons des fiches… Les boutons qui suppriment gardent un texte rouge.
+- Les filtres, les onglets (Semaine, Mois…) et les petits boutons ronds (flèches, fermer) gardent leur forme : ce sont des sélecteurs, pas des actions.
+- **Planning** : dans les colonnes des jours, l'heure et le statut passent à la ligne au lieu de chevaucher le nom de la séance (depuis la nouvelle barre, les colonnes sont un peu plus étroites).
+
 ## 5.14.1
 
 - **Une vraie barre latérale** : collée au bord gauche, du haut en bas de l'écran, sans arrondi ni marge, avec un simple filet à droite.
