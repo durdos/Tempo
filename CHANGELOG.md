@@ -8,6 +8,15 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.15.2
+
+**Un bouton principal, un bouton secondaire.**
+
+- **Principal** (ce qui fait avancer : Valider, Démarrer, Je le mange aujourd'hui, Voir la séance…) : noir chromé en clair. En sombre, il s'inverse en chrome argent avec le texte noir, pour qu'on le repère tout de suite.
+- **Secondaire** (les à-côtés : Modifier, Sélectionner, Synchroniser l'agenda, Masquer l'exemple, Plus tard…) : un verre clair avec un filet chromé en clair, un verre fumé avec un filet blanc en sombre. Même forme, même reflet, même grain que le principal.
+- Les boutons qui suppriment gardent leur texte rouge, en style secondaire.
+- **Le reflet ne reste plus figé au milieu des boutons.** Sur téléphone, il passe maintenant à chaque appui, puisqu'il n'y a pas de survol au doigt.
+
 ## 5.15.1
 
 **Le téléphone suit la nouvelle barre latérale.**
