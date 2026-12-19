@@ -8,6 +8,17 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.14
+
+**Nouvelle barre latérale sur ordi, une recherche partout, et des interrupteurs pour tes sports.**
+
+- **Deux étages** : à gauche, un rail noir avec tes univers (Accueil, Entraînement, Progression, Corps, Claude). La case chromée glisse jusqu'à l'univers où tu es. En bas, Réglages et ton avatar, avec un point vert quand le Sheet est à jour.
+- **Le panneau change avec l'univers** : ses pages avec leurs compteurs, puis des listes vivantes. Accueil : aujourd'hui (séance, midi, nuit), à venir, dernières séances. Entraînement : tes sports et tes dernières séances. Progression : tes records récents. Corps : ta dernière pesée et ta semaine. Claude : les Préparer, tes bilans du dimanche. Les anneaux suivent le sens des chiffres : vert c'est bien, rouge c'est à surveiller.
+- **En bas du panneau** : une carte d'avancement (ta semaine, ton cycle muscu, ta sensation sur 4 semaines, ton sommeil ou ton prochain bilan) et le bouton noir de l'action du moment, aussi au clavier avec ⌘ Entrée.
+- **Recherche ⌘K** (Ctrl K sur PC) : une page, une séance ou un exercice. Flèches pour choisir, Entrée pour ouvrir, Échap pour fermer.
+- **Tes sports** : chaque interrupteur masque ou remet un sport dans la liste des séances. Plusieurs à la fois, et Tempo s'en souvient. Une ligne sur la page Séances rappelle ce qui est masqué, avec « Tout afficher ».
+- Sur téléphone, rien ne change : ta barre du bas reste la même.
+
 ## 5.13.1
 
 **La fiche du plat est là où tu notes ton midi.**
