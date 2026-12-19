@@ -8,6 +8,14 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.15.1
+
+**Le téléphone suit la nouvelle barre latérale.**
+
+- **Barre du bas** : noire chromée, comme le rail sur ordi. Accueil, Entraînement, la séance du jour au centre (bouton chromé clair), Corps, Menu. L'univers où tu es s'allume dans la case chromée.
+- **Menu** : le même panneau que sur ordi. En haut, tes cinq univers dans une bande noire (Accueil, Séances, Progression, Corps, Claude) ; en dessous, les pages, les listes vivantes, la carte d'avancement et le bouton de l'action du moment. Le menu s'ouvre sur l'univers de la page où tu es, et tu passes d'un univers à l'autre sans quitter le menu. Réglages et l'état du Sheet en bas.
+- **Le logo de Tempo** en haut de l'accueil et du menu, à la place de la petite boule.
+
 ## 5.15
 
 **Chaque séance de muscu a un vrai nom.**
