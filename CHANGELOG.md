@@ -8,6 +8,14 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.15.2.1
+
+**Les bilans du dimanche se mettent à jour.**
+
+- Le mode hors connexion gardait pour toujours la première version d'un bilan lue depuis durdos.github.io/bilans : un bilan corrigé après coup ne s'affichait jamais dans Cycle muscu › Bilans (sur Firefox, sur le téléphone…), et un nouveau bilan pouvait ne pas apparaître.
+- Les bilans passent maintenant par le réseau d'abord, avec une adresse qui change à chaque fois pour que GitHub ne renvoie pas une vieille copie. La copie ne sert que sans réseau.
+- **À garder dans les prochaines versions** : le bloc `/bilans/` de `sw.js`. Si `sw.js` est regénéré ailleurs, il faut l'y reporter, sinon le problème revient.
+
 ## 5.15.2
 
 **Un bouton principal, un bouton secondaire.**
