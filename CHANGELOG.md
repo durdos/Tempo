@@ -8,6 +8,16 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.17.0
+
+**Tes courses du midi, pour les midis Auchan.**
+
+- Chaque midi Auchan arrive avec **ce que tu achètes** : les articles et les quantités, rangés par rayon (traiteur, frais, épicerie, fruits et légumes), et à part ce que tu as déjà (sauce soja, cacahuètes…). Juste en dessous, **Au bureau** : comment le monter et le réchauffer.
+- La section **Tes courses du midi** montre tes prochains midis Auchan, jour par jour. Tu coches au magasin, le compteur te dit ce qu'il reste, « Copier la liste » la met dans tes notes.
+- Le bouton **Ce que j'achète** ouvre la liste du midi depuis Ton prochain midi, depuis chaque midi de Ta semaine et depuis la carte Ton midi de l'accueil.
+- La liste et la façon de faire vivent dans ton Sheet, onglet Repas (colonnes Courses et Au bureau). /recette les envoie avec chaque midi Auchan ; renvoyer le même midi sans liste garde celle qui est déjà là.
+- Le batch ne montre plus de liste de courses sur la page (tu l'as déjà dans la conversation avec /recette) : elle reste dans la fiche du plat.
+
 ## 5.16.0
 
 **Chaque plat a un titre, et sa liste de courses.**
