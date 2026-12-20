@@ -8,6 +8,26 @@ L'ancien numéro (23 à 131) est indiqué entre parenthèses.
 Le 11 décembre 2026, les numéros de Tempo 5 ont été remis en règle : une retouche de design ou un réglage fait monter le troisième chiffre, et le deuxième ne bouge que pour une vraie nouveauté (quelque chose qu'on ne pouvait pas faire avant). L'ancien numéro est indiqué entre parenthèses (« avant 5.22.0 »).
 
 
+## 5.16.0
+
+**Chaque plat a un titre, et sa liste de courses.**
+
+- **Un titre court** pour chaque plat (« Porc soja gingembre cacahuète »), avec ce qu'il y a dans l'assiette en dessous (« riz jasmin, haricots verts »). Partout : Ton prochain midi, Ta semaine, Tes plats, la fiche du plat et l'accueil. /recette l'envoie désormais ; pour les anciens plats, Tempo prend ce qui précède la première virgule du nom.
+- **Tes courses**, juste sous Ton prochain midi : pour chaque plat qui arrive, la liste de ce qu'il faut acheter, rangée par rayon (fruits et légumes, boucherie, frais, surgelés, épicerie), avec les quantités, et à part ce qui est sûrement déjà dans tes placards. Tu coches au fur et à mesure dans le magasin, et le compteur te dit ce qu'il reste. Les cases restent cochées sur ton téléphone. « Copier la liste » la met en texte pour tes notes.
+- La liste s'ouvre aussi en un tap depuis Ton prochain midi, chaque midi de Ta semaine, la fiche du plat et la carte Ton midi de l'accueil.
+- /recette envoie la liste complète du plat (onglet Plats, colonnes Titre et Courses). Pour les plats déjà là, Tempo la fabrique à partir de leurs ingrédients.
+- Le dimanche, Ta semaine montre directement la semaine qui arrive quand celle en cours n'a plus de midi prévu.
+- Un plat renvoyé par /recette sans ses ingrédients garde ceux qu'il avait.
+- La page Alimentation passe au même style que l'accueil sur ordinateur (angles droits, filets, étiquettes en capitales), et les liens soulignés de Ton prochain midi deviennent de vrais boutons : Liste de courses (principal) et Fiche du plat (secondaire).
+
+## 5.15.3
+
+**L'accueil parle la même langue que la barre latérale (sur ordinateur).**
+
+- Les cartes de l'accueil perdent leurs coins arrondis et leurs ombres : elles sont collées en grille et séparées par le même filet fin que la barre.
+- Les petites étiquettes des cartes (Ta nuit, Dernière séance, Ton année…) et la date au-dessus de "Bonjour" passent en police à chasse fixe et en capitales, comme "À venir" et "Dernières séances" dans la barre.
+- Rien ne change sur téléphone, ni sur les autres pages.
+
 ## 5.15.2.1
 
 **Les bilans du dimanche se mettent à jour.**
